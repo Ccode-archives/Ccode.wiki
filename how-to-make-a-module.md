@@ -9,3 +9,5 @@ module_name
  |_com.txt
 ```
 Put your functions in `module_name.js` then list them in `com.txt` with no extra white-space.
+# Warning
+> Don't import any commands in module files and try to use unique names for functions.
