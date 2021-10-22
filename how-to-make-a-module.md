@@ -1,4 +1,4 @@
-# how to start
+# How to start
 Ccode module are used by the import command.  
 Set up your project structure like:
 ```
@@ -9,7 +9,7 @@ module_name
  |_com.txt
 ```
 Put your functions in `module_name.js` then list them in `com.txt` with one extra newline at the end.
-## example
+## Example
 module.js contents:
 ```javascript
 function test() {
@@ -25,5 +25,7 @@ test
 test_func
 
 ```
+# Builtins.js's commands are available for use.
+You can use any commands declared in Builtins.js.
 # Warning
 > Don't import any commands in module files and try to use unique names for functions.
