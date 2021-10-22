@@ -1,1 +1,1 @@
-This wiki is still in development.
+Welcome to the Ccode language wiki!
