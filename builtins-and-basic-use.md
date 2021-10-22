@@ -3,7 +3,7 @@
 ```
 print('hi')
 ```
-### imports
+### Import syntax:
 ```
 import <module name>
 ```
@@ -13,7 +13,7 @@ See how this works in [imports.cc](https://github.com/Ccode-lang/Ccode/blob/main
 ```
 set h = 5
 ```
-#### syntax2:
+#### Syntax2:
 ```
 h = 5
 ```
@@ -36,11 +36,11 @@ input(">>")
 h = input(">>")
 ```
 This gets user input and stores it in the given variable.
-### inline javascript
+### Inline javascript
 ```
 js <js command> js
 ```
-### While
+### While syntax:
 ```
 while h == 1 {  
 print 'hi'  
