@@ -1,9 +1,9 @@
 # os module
-## usage
+## Usage
 ```
 import os
 ```
-## imported commands
+## Imported commands
 ### shell()
 It runs the command given.(using commands with stdout output won't print till the end)  
 How to use:
