@@ -36,6 +36,11 @@ input(">>")
 h = input(">>")
 ```
 This gets user input and stores it in the given variable.
+### Sleep syntax:
+```
+// use milliseconds
+sleep(5000)
+```
 ### Inline javascript
 ```
 js <js command> js
