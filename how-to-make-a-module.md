@@ -27,5 +27,7 @@ test_func
 ```
 # Builtins.js's commands are available for use.
 You can use any commands declared in Builtins.js.
+# Submit them to the package manager
+Open a pull at the `pack-list` repo.
 # Warning
 > Don't import any commands in module files and try to use unique names for functions.
