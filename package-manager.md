@@ -7,6 +7,8 @@ It reads The names and the links out of the file and inputs their info to the pr
 python3 reppack.py <package name>
 # remove
 python3 reppack.py remove <package folder name>
+# refresh package list (do this if you have problems installing packages)
+python3 reppack.py refresh
 # help
 python3 reppack.py
 ```
