@@ -12,3 +12,5 @@ python3 reppack.py refresh
 # help
 python3 reppack.py
 ```
+# Report problems
+[issues](https://github.com/Ccode-lang/reppack/issues)
