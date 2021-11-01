@@ -1,5 +1,5 @@
 # How to start
-Ccode module are used by the import command.  
+Ccode modules are used by the import command.  
 Set up your project structure like:
 ```
 module_name
