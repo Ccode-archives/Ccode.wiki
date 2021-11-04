@@ -1,3 +1,7 @@
+## Important!
+* Don't use a function as a argument for a function.  Please store the function output in a variable.
+* All types used for variables in JavaScript can be used in Ccode.
+
 ## Included commands
 ### Print syntax: 
 ```
