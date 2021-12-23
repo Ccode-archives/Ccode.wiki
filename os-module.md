@@ -5,7 +5,7 @@ import os
 ```
 ## Imported commands
 ### shell()
-It runs the command given. (using commands with stdout output won't print till the end)  
+It runs the command given. Using commands with stdout output won't print at all. (Intended)  
 How to use:
 ```
 shell(<string>)
